@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/S0Main.unity
+    guid: 12581f38c1de523e86034a7c96439756
+  - enabled: 1
+    path: Assets/Scenes/S1Learn.unity
+    guid: 3a3a12634dff5669a1cb67c15094829f
+  - enabled: 1
+    path: Assets/Scenes/S2Control.unity
+    guid: 41e5915407da5688863b22823fb59dc3
+  - enabled: 1
+    path: Assets/Scenes/S7Control2.unity
+    guid: 843303574d49592a886364c5ada465e4
+  - enabled: 1
+    path: Assets/Scenes/S4Settings.unity
+    guid: 12b316a2156d568990cd5863e194fb13
+  - enabled: 1
+    path: Assets/Scenes/S5Results.unity
+    guid: e74d62fb1c4558929ce4c76025d3f90f
+  - enabled: 1
+    path: Assets/Scenes/S6Learn2.unity
+    guid: 3db507112a045963a38a524ac0a98c4b
+  - enabled: 1
+    path: Assets/Scenes/SHelp.unity
+    guid: 7c9b2defb8925b8e8d0705ba29cbd55e
+  m_configObjects: {}

@@ -1,0 +1,46 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Administrator" at "2026-06-14T11:05:32.615784Z"
+[Licensing::Client] Code 1 while verifying Licensing Client signature (process Id: 15844, path: "F:/Unity/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.16.2'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Administrator"
+[Licensing::IpcConnector] LicenseClient-Administrator channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Administrator-2022.3.62" at "2026-06-14T11:05:32.6337377Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 27132, path: "F:/Unity/2022.3.62f3c1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.16.2+bdef8f5
+  Session Id:              a7d457e362fe4c15b7209a696ab9d329
+  Correlation Id:          f5a59fbcd2539585b3fc20dc635b1aee
+  External correlation Id: 9157350971784632183
+  Machine Id:              76zUVdVkbu0hC9WVbTsgAcgBBJY=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Administrator-2022.3.62" (connect: 0.00s, validation: 0.01s, handshake: 0.13s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Administrator-2022.3.62-notifications" at "2026-06-14T11:05:32.7773186Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully updated license
+Built from '2022.3/china_unity/release' branch; Version is '2022.3.62f3c1 (1623fc0bbb97) revision 1451004'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'zh' Physical Memory: 8043 MB
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "F4-ZVM3-N34Q-XMWA-NVMA-XXXX"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+[Licensing::Client] Successfully resolved entitlement details
+
+COMMAND LINE ARGUMENTS:
+F:\Unity\2022.3.62f3c1\Editor\Unity.exe
+-projectPath
+F:\HomeWork_Unity\HomeWork_2\My
+project
+(2)
+-quit
+-batchmode
+-nographics
+-logFile
+F:\HomeWork_Unity\HomeWork_2\My
+project
+(2)\Logs\setup_powershell.log
+-executeMethod
+EnglishWords.Editor.FullSetup.Step4_WireUpReferences
+Couldn't set project path to: F:/HomeWork_Unity/HomeWork_2/My project (2)/F:/HomeWork_Unity/HomeWork_2/My
+Exiting without the bug reporter. Application will terminate with return code 1
